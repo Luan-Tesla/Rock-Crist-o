@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sportfolio - Rock Cristão</title>
+  <style>
+    /* 🎨 Paleta de cores (inspirada em Skillet e Ashes Remain) */
+    :root {
+      --preto: rgb(13, 13, 13);
+      --cinza: rgb(46, 46, 46);
+      --branco: rgb(245, 245, 245);
+      --vermelho: rgb(178, 34, 34);
+      --azul: rgb(30, 58, 138);
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: var(--preto);
+      color: var(--branco);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(to right, var(--vermelho), var(--azul));
+      padding: 2rem;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      margin-top: 1rem;
+    }
+
+    nav a {
+      color: var(--branco);
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: var(--vermelho);
+    }
+
+    section {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    section h2 {
+      color: var(--vermelho);
+      margin-bottom: 1rem;
+    }
+
+    .bandas {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--cinza);
+      padding: 1rem;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.5);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    footer {
+      background: var(--cinza);
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Sportfolio - Rock Cristão</h1>
+    <nav>
+      <a href="#origem">Origem</a>
+      <a href="#bandas">Bandas</a>
+      <a href="#impacto">Impacto</a>
+    </nav>
+  </header>
+
+  <section id="origem">
+    <h2>🎸 Como surgiu o Rock Cristão?</h2>
+    <p>
+      O Rock Cristão surgiu como uma forma de unir a energia do rock com mensagens de fé e esperança. 
+      Desde os anos 70, bandas começaram a usar o estilo musical para expressar valores espirituais e alcançar jovens que se identificavam com a força da música.
+    </p>
+  </section>
+
+  <section id="bandas">
+    <h2>🔥 Bandas em Destaque</h2>
+    <div class="bandas">
+      <div class="card">
+        <img src="unnamed.jpeg" alt="Skillet">
+        <h3>Skillet</h3>
+        <p>
+          Banda formada em 1996, mistura rock, metal e música eletrônica com letras inspiradoras. 
+          Seus álbuns, como <em>Awake</em> e <em>Unleashed</em>, marcaram gerações.
+        </p>
+      </div>
+
+      <div class="card">
+        <img src="ab6761610000e5ebdfd9103906025688a81272f4.jpg" alt="Ashes Remain">
+        <h3>Ashes Remain</h3>
+        <p>
+          Conhecida por letras emocionantes e melodias intensas, Ashes Remain combina rock alternativo com mensagens de esperança e superação.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="impacto">
+    <h2>🌍 Impacto Cultural</h2>
+    <p>
+      O Rock Cristão tem inspirado milhões de pessoas ao redor do mundo, não apenas pela música, mas pela mensagem positiva. 
+      Ele criou uma ponte entre espiritualidade e cultura pop, mostrando que fé e arte podem andar juntas.
+    </p>
+  </section>
+
+  <footer>
+    <p>Feito por Luan Gabriel ✨ | Projeto Sportfolio 2025</p>
+  </footer>
+</body>
+</html>
